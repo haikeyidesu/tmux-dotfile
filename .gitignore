@@ -1,0 +1,9 @@
+# Ignore the TPM folder and all standard downloaded plugins
+plugins/*
+
+# explicitly ALLOW Git to track our custom hacked Catppuccin theme!
+!plugins/catppuccin-tmux/
+
+# (Optional) Ignore tmux sessionizer history/logs if it generates any
+*.log
+.DS_Store
